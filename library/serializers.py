@@ -34,3 +34,5 @@ class BookSerializer(serializers.ModelSerializer):
                 "Количество страниц должно быть больше 0."
             )
         return value
+
+
